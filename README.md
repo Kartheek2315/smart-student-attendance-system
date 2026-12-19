@@ -1,6 +1,5 @@
 # Smart Student Attendance Management System
 
-[![CI](https://github.com/Kartheek2315/smart-student-attendance-system/actions/workflows/ci.yml/badge.svg)](https://github.com/Kartheek2315/smart-student-attendance-system/actions/workflows/ci.yml)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
