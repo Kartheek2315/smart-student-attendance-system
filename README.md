@@ -1,7 +1,30 @@
 # Smart Student Attendance Management System
 
-A modern, responsive Student Attendance Management Portal built for a college
-project demonstration and placement interview.
+[![CI](https://github.com/Kartheek2315/smart-student-attendance-system/actions/workflows/ci.yml/badge.svg)](https://github.com/Kartheek2315/smart-student-attendance-system/actions/workflows/ci.yml)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-Auth_%2B_Firestore-FFCA28?logo=firebase&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
+A modern, responsive attendance portal for colleges with separate
+**Admin / Faculty** and **Student** experiences. Faculty can mark daily
+attendance, manage students, classes and subjects, spot students below 75%,
+and export monthly reports. Students can track their overall and
+subject-wise attendance, history and low-attendance warnings.
+
+Built as a college project and placement-interview demonstration, with a
+working demo mode that runs immediately — no backend setup required.
+
+## Highlights
+
+- Role-based faculty and student dashboards
+- Present / Absent / Late marking with duplicate protection
+- Automatic attendance percentage calculation
+- Low-attendance alerts below 75%
+- Charts, monthly calendar, search, filters and CSV report export
+- Responsive SaaS-style interface for desktop, tablet and mobile
+- Optional Firebase Authentication and Cloud Firestore configuration
 
 ## Tech stack
 
@@ -16,7 +39,10 @@ project demonstration and placement interview.
 You need [Node.js](https://nodejs.org) 18 or newer.
 
 ```bash
-# 1. Unzip the project and open a terminal in this folder
+# 1. Clone the repository
+git clone https://github.com/Kartheek2315/smart-student-attendance-system.git
+cd smart-student-attendance-system
+
 # 2. Install dependencies
 npm install
 
@@ -132,3 +158,35 @@ prevents duplicate attendance entries at the database level.
 Log in as faculty, open **Setup Guide**, and click **Reset demo data**.
 This restores the original 2 classes, 10 subjects, 24 students and
 4 weeks of attendance.
+
+## How it works
+
+```text
+Faculty / Student login
+        │
+        ▼
+React portal (role-based views)
+        │
+        ├── Demo mode ──► localStorage persistence + seeded sample data
+        │
+        └── Firebase mode ──► Firebase Authentication + Cloud Firestore
+```
+
+Attendance records are uniquely identified by
+`studentId + subjectId + date`, so re-marking the same session updates the
+existing record instead of creating a duplicate.
+
+## Roadmap
+
+- [ ] Connect the portal to a REST API backend
+- [ ] Add screenshots and a hosted live demo
+- [ ] Add automated tests for attendance calculations
+- [ ] Add email or in-app notifications for low attendance
+
+## Author
+
+**Duba Sri Siva Mani Kartheek** — [@Kartheek2315](https://github.com/Kartheek2315)
+
+## Licence
+
+This project is available under the [MIT Licence](LICENSE).
